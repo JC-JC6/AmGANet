@@ -1,12 +1,6 @@
 # AmGANet: Attribute-Modulated Geometric Alignment Attention for Language-Guided Medical Image Segmentation
-Official implementation of **AmGANet**.
-
-> **Manuscript status**  
-> This work is currently **under review** at *Information Fusion*.
 
 
-> **Publication note**  
-> If the manuscript is accepted for publication, this repository and any related materials will be updated to reflect the final publication information and applicable sharing policies.
 
 ## Overview
 ![main figure](assets/3D.png)
